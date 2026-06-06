@@ -1,0 +1,44 @@
+{% extends "base.html" %} {% block content %}
+
+<div class="auth-container">
+  <div class="card auth-card">
+    <div class="logo-area" style="text-align: center; margin-bottom: 15px">
+      <img
+        src="{{ url_for('static', filename='img/logo.png') }}"
+        alt="ArthaDesk Logo"
+        style="width: 80px"
+      />
+      <h2>ArthaDesk</h2>
+      <p style="font-size: 14px; color: #555">Track. Grow. Manage</p>
+    </div>
+
+    <h2 class="card-title" style="text-align: center; margin-bottom: 15px">
+      Create Account
+    </h2>
+
+    <form method="post">
+      <label>Name</label>
+      <input name="name" required />
+
+      <label>Email</label>
+      <input name="email" type="email" required />
+
+      <label>Password</label>
+      <input name="password" type="password" required />
+      <small class="hint">
+        Password must be 8+ characters, 1 uppercase & 1 special character
+      </small>
+
+
+      <button type="submit" class="btn" style="width: 100%; margin-top: 10px">
+        Signup
+      </button>
+    </form>
+
+    <p style="margin-top: 12px; text-align: center">
+      Already have an account? <a href="/login">Login</a>
+    </p>
+  </div>
+</div>
+
+{% endblock %}

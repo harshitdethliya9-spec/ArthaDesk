@@ -1,0 +1,63 @@
+{% extends "base.html" %} {% block content %}
+
+<h1 class="page-title">Dashboard</h1>
+
+<!-- SUMMARY SECTION -->
+<div class="summary-container">
+  <div class="summary-card income">
+    <h4>Total Income</h4>
+    <h2>₹{{ "%.2f"|format(total_income) }}</h2>
+  </div>
+
+  <div class="summary-card expense">
+    <h4>Total Expense</h4>
+    <h2>₹{{ "%.2f"|format(total_expense) }}</h2>
+  </div>
+
+  <div class="summary-card balance">
+    <h4>Balance</h4>
+    <h2>₹{{ "%.2f"|format(balance) }}</h2>
+  </div>
+</div>
+
+<!-- ADD BUTTON -->
+<div class="action-bar">
+  <a href="/add" class="btn-primary">+ Add Transaction</a>
+</div>
+
+<!-- TRANSACTIONS TABLE -->
+<div class="card table-card">
+  <h3>Your Transactions</h3>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Amount</th>
+        <th>Type</th>
+        <th>Category</th>
+        <th>Description</th>
+        <th>Date</th>
+        <th style="text-align: center">Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for t in transactions %}
+      <tr>
+        <td>₹{{ "%.2f"|format(t.amount) }}</td>
+        <td class="{{ t.type|lower }}">{{ t.type }}</td>
+        <td>{{ t.category }}</td>
+        <td>{{ t.description }}</td>
+        <td>{{ t.date }}</td>
+        <td class="actions">
+          <a href="/edit/{{ t.transaction_id }}" class="edit">Edit</a>
+          <form method="post" action="/delete/{{ t.transaction_id }}">
+            <button type="submit" class="delete">Delete</button>
+          </form>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+{% endblock %}

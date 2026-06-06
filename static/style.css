@@ -1,0 +1,257 @@
+/* RESET & GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+body {
+  background: #f4f6f8;
+} /* LAYOUT */
+.layout {
+  display: flex;
+  min-height: 100vh;
+} /* SIDEBAR */
+.sidebar {
+  width: 250px;
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+.logo-area img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+.logo-area h2 {
+  font-size: 20px;
+}
+.logo-area p {
+  font-size: 12px;
+  opacity: 0.8;
+}
+.sidebar nav {
+  margin-top: 30px;
+}
+.sidebar nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px 0;
+}
+.sidebar nav a:hover {
+  opacity: 0.8;
+}
+.logout {
+  color: #ff6b6b;
+} /* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 25px;
+  background: #6c5ce7;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-logo {
+  width: 40px;
+}
+.nav-right a {
+  color: #fff;
+  text-decoration: underline;
+  margin-left: 5px;
+} /* CONTAINER */
+.container {
+  padding: 20px;
+} /* PAGE TITLES */
+.page-title {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+} /* SUMMARY CARDS */
+.summary-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.summary-card {
+  flex: 1;
+  min-width: 150px;
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.income {
+  background: #2ecc71;
+}
+.expense {
+  background: #e74c3c;
+}
+.balance {
+  background: #3498db;
+} /* BUTTONS */
+.action-bar {
+  margin: 20px 0;
+}
+.btn-primary {
+  background: #6c5ce7;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-primary:hover {
+  background: #5a4cd1;
+}
+.auth-card .btn {
+  background: #6c5ce7;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.auth-card .btn:hover {
+  background: #5a4cd1;
+} /* CARDS */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.table-card {
+  overflow-x: auto;
+} /* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+th,
+td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+th {
+  background: #f1f1f1;
+}
+.income {
+  color: #f1f4f2;
+  font-weight: bold;
+}
+.expense {
+  color: #f8f3f3;
+  font-weight: bold;
+} /* ACTION BUTTONS */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.edit {
+  background: #27ae60;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.delete {
+  background: #e74c3c;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+} /* AUTH (LOGIN/SIGNUP/ADD/EDIT) */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+}
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.auth-card input,
+.auth-card select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.auth-card a {
+  color: #6c5ce7;
+  text-decoration: none;
+}
+.auth-card a:hover {
+  text-decoration: underline;
+} /* LOGO AREA IN AUTH FORMS */
+.logo-area {
+  text-align: center;
+  margin-bottom: 15px;
+}
+.logo-area img {
+  width: 80px;
+}
+.logo-area h2 {
+  font-size: 22px;
+  color: #333;
+}
+.logo-area p {
+  font-size: 14px;
+  color: #555;
+} /* BRAND TEXT IN NAVBAR */
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.brand-text h1 {
+  font-size: 22px;
+  margin: 0;
+}
+.tagline {
+  font-size: 12px;
+  opacity: 0.85;
+  letter-spacing: 0.4px;
+} /* Yaha se */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.btn {
+  margin-top: 10px;
+  padding: 10px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn.danger {
+  background: #dc2626;
+}
+.hint {
+  font-size: 12px;
+  color: #777;
+}
